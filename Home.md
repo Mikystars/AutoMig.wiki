@@ -1,4 +1,4 @@
-# Welcome to the AutoMig wiki!
+# Welcome to the AutoMig wiki! WIP
 Here you will find everything you need to know before (and after) you start building your own AutoMig.
 
 # What is AutoMig?
